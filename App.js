@@ -1,12 +1,17 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View, SafeAreaView, StatusBar } from 'react-native';
+import CepScreen from './CepScreen';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <SafeAreaView style={styles.container}>
+      {}
+      <StatusBar barStyle="dark-content" backgroundColor="#F5F7FA" />
+      
+      {}
+      <CepScreen />
+      
+    </SafeAreaView>
   );
 }
 
